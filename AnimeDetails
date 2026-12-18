@@ -1,0 +1,1 @@
+VideoPlayer(TRIAL_VIDEO, Modifier.fillMaxWidth().height(220.dp))
